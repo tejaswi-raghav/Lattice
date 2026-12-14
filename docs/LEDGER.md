@@ -33,7 +33,8 @@ phones, Safari and Firefox, screen readers, contrast ratios, load, backup restor
 
 ## Deployment note
 
-The repository is linked to a Vercel project that deploys `main` to production.
-`vercel.json` turns automatic deploys off for `surreal-universe` only. Merging to
-`main` would publish a static build, which runs as the unsaved demo because Vercel
-does not run `server/`. Remove `vercel.json` when you want branch previews again.
+The repository is linked to a Vercel project that deploys `main` to production and
+other branches to protected previews. `vercel.json` builds the static app with the
+same security headers as `server/`. Vercel does not run `server/`, so a Vercel
+deployment is always the unsaved demo. Real accounts need a host running the server
+and PostgreSQL. To undo a release, promote the previous deployment in Vercel.
