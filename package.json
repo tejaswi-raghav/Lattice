@@ -2,20 +2,31 @@
   "name": "lattice",
   "private": true,
   "version": "0.1.0",
-  "description": "A private, volumetric social sanctuary — self-hosted, invite-only, zero-telemetry.",
+  "description": "A private, self-hosted, invite-only social universe. No ads, no rankings, no telemetry.",
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "server": "node --watch server/index.js",
     "build": "vite build",
-    "preview": "vite preview"
+    "start": "node server/index.js",
+    "test": "bash scripts/test.sh"
   },
   "dependencies": {
-    "lucide-react": "^0.383.0",
+    "@fontsource-variable/anybody": "^5.3.1",
+    "@fontsource-variable/bodoni-moda": "^5.3.1",
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "pg": "^8.23.1",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.1",
     "vite": "^5.4.0"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
   }
 }

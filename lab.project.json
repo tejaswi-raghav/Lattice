@@ -1,0 +1,11 @@
+{
+  "name": "lattice",
+  "title": "Lattice",
+  "repository": "https://github.com/tejaswi-raghav/Lattice",
+  "status": "working prototype, not production ready",
+  "primaryProject": 106,
+  "projects": [106, 107, 103, 102, 112, 108, 202, 224, 263, 265],
+  "notBuilt": [108],
+  "documentation": "docs/LAB.md",
+  "licence": "MIT"
+}
